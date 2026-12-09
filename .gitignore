@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets
+dataset/
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.cbm
+
+# Sensitive files
+.env
+.streamlit/secrets.toml
+
+# Editor settings
+.vscode/
+
+# Training cache
+catboost_info/
